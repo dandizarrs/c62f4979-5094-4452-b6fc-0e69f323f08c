@@ -1,0 +1,4 @@
+1798589824s 1 https://dandiarchive.s3.amazonaws.com/zarr/c62f4979-5094-4452-b6fc-0e69f323f08c/sample-c09s02/labels/ARM/1/zarr.json?versionId=U2Mas.74LRyWF6f82NDPeEIuDGL2uBKF
+1798589824s 1 https://api.dandiarchive.org/api/zarr/c62f4979-5094-4452-b6fc-0e69f323f08c/files?prefix=sample-c09s02%2Flabels%2FARM%2F1%2Fzarr.json&download=true
+1798589824s 1 https://dandiarchive.s3.amazonaws.com/zarr/c62f4979-5094-4452-b6fc-0e69f323f08c/sample-c09s02/labels/D99/1/zarr.json?versionId=cxws_4PZBE4kkzdRCJcSuZkt7gbjSVsg
+1798589824s 1 https://api.dandiarchive.org/api/zarr/c62f4979-5094-4452-b6fc-0e69f323f08c/files?prefix=sample-c09s02%2Flabels%2FD99%2F1%2Fzarr.json&download=true
